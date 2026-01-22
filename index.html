@@ -42,23 +42,21 @@
             </ul>
         </div>
 
-      <div class="hidden md:flex items-center relative z-[100]">
-    <div class="relative group cursor-pointer">
-        <div class="flex items-center justify-center w-10 h-10 rounded-full bg-white/5 border border-white/10 hover:bg-[#E50914] transition-all duration-300 shadow-lg">
-            <i class="fas fa-globe text-gray-300 group-hover:text-white text-sm"></i>
-            <span class="lang-text absolute -bottom-1 -right-1 bg-white text-black text-[8px] font-black px-1 rounded-sm border border-black uppercase pointer-events-none">
-                EN
-            </span>
-        </div>
+      <div id="desktop-lang-btn" class="relative cursor-pointer">
+    <div class="flex items-center justify-center w-10 h-10 rounded-full bg-white/5 border border-white/10 hover:bg-[#E50914] transition-all duration-300 shadow-lg">
+        <i class="fas fa-globe text-gray-300 hover:text-white text-sm"></i>
+        <span class="lang-text absolute -bottom-1 -right-1 bg-white text-black text-[8px] font-black px-1 rounded-sm border border-black uppercase pointer-events-none">
+            EN
+        </span>
+    </div>
 
-        <div class="absolute top-full right-0 mt-2 w-40 bg-[#1a1a1a] border border-white/10 rounded-lg shadow-2xl opacity-0 group-hover:opacity-100 invisible group-hover:visible transition-all duration-300 overflow-hidden">
-            <button type="button" onclick="changeLanguage('en')" class="w-full text-left px-4 py-3 text-xs hover:bg-[#E50914] hover:text-white flex items-center gap-3 font-bold border-b border-white/5 transition-colors text-white">
-                <img class="w-4" src="https://flagcdn.com/w20/us.png"> English
-            </button>
-            <button type="button" onclick="changeLanguage('id')" class="w-full text-left px-4 py-3 text-xs hover:bg-[#E50914] hover:text-white flex items-center gap-3 font-bold transition-colors text-white">
-                <img class="w-4" src="https://flagcdn.com/w20/id.png"> Indonesia
-            </button>
-        </div>
+    <div id="desktop-lang-menu" class="absolute top-full right-0 mt-2 w-40 bg-[#1a1a1a] border border-white/10 rounded-lg shadow-2xl hidden transition-all duration-300 overflow-hidden z-[200]">
+        <button type="button" onclick="changeLanguage('en')" class="w-full text-left px-4 py-3 text-xs hover:bg-[#E50914] hover:text-white flex items-center gap-3 font-bold border-b border-white/5 transition-colors text-white">
+            <img class="w-4" src="https://flagcdn.com/w20/us.png"> English
+        </button>
+        <button type="button" onclick="changeLanguage('id')" class="w-full text-left px-4 py-3 text-xs hover:bg-[#E50914] hover:text-white flex items-center gap-3 font-bold transition-colors text-white">
+            <img class="w-4" src="https://flagcdn.com/w20/id.png"> Indonesia
+        </button>
     </div>
 </div>
 

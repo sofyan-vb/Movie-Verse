@@ -167,14 +167,12 @@ async function init() {
 }
 
 window.changeLanguage = async function(lang) {
- 
     if (currentLang === lang) return;
 
     localStorage.setItem('movieverse_lang', lang);
     currentLang = lang;
 
     updatePageText();
-
     if (document.getElementById('hero-section')) {
       
         if (heroInterval) clearInterval(heroInterval); 
@@ -183,7 +181,6 @@ window.changeLanguage = async function(lang) {
         await getPopularMovies();
     
         if (genreContainer) await getGenres(); 
-    
         currentPage = 1;
         currentMovies = [];
         if (movieContainer) movieContainer.innerHTML = ''; 
@@ -197,6 +194,27 @@ window.changeLanguage = async function(lang) {
     const msg = lang === 'id' ? "Bahasa diubah ke Indonesia" : "Language changed to English";
     showToast(msg);  
 }
+
+
+document.addEventListener('DOMContentLoaded', () => {
+    const langBtn = document.getElementById('desktop-lang-btn');
+    const langMenu = document.getElementById('desktop-lang-menu');
+
+    if (langBtn && langMenu) {
+       
+        langBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            langMenu.classList.toggle('hidden');
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!langBtn.contains(e.target)) {
+                langMenu.classList.add('hidden');
+            }
+        });
+    }
+});
+
 
 function updatePageText() {
    
