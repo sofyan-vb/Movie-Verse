@@ -522,6 +522,10 @@ body {
     #hero-side-carousel {
         display: none !important;
     }
+
+    #desktop-lang-btn {
+        display: none !important;
+}
 }
 
 
@@ -556,7 +560,7 @@ body {
 }
 
 /* =========================================
-             MY LIST SPECIFIC STYLES 
+           MY LIST SPECIFIC STYLES 
    ========================================= */
 
 #global-backdrop {
